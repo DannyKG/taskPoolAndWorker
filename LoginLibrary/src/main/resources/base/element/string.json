@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "shared_desc",
+      "value": "description"
+    },
+    {
+      "name": "LoginLibraryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "LoginLibraryAbility_label",
+      "value": "label"
+    }
+  ]
+}

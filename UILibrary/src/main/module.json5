@@ -1,0 +1,9 @@
+{
+  "module": {
+    "name": "UILibrary",
+    "type": "har",
+    "deviceTypes": [
+      "default"
+    ]
+  }
+}

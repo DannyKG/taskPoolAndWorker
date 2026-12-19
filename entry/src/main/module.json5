@@ -1,0 +1,98 @@
+{
+  "module": {
+    "name": "entry",
+    "type": "entry",
+    "description": "$string:module_desc",
+    "mainElement": "EntryAbility",
+    "deviceTypes": [
+      "phone"
+    ],
+    "deliveryWithInstall": true,
+    "installationFree": false,
+    "pages": "$profile:main_pages",
+    "abilities": [
+      {
+        "name": "EntryAbility",
+        "srcEntry": "./ets/entryability/EntryAbility.ets",
+        "description": "$string:EntryAbility_desc",
+        "icon": "$media:layered_image",
+        "label": "$string:EntryAbility_label",
+        "startWindowIcon": "$media:startIcon",
+        "startWindowBackground": "$color:start_window_background",
+        "exported": true,
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "ohos.want.action.home",
+              "ohos.nfc.tag.action.TAG_FOUND",
+              "ohos.nfc.cardemulation.action.HOST_APDU_SERVICE"
+            ],
+            "uris": [
+              {
+                "type": "tag-tech/NfcA"
+              },
+              {
+                "type": "tag-tech/NfcB"
+              },
+              {
+                "type": "tag-tech/IsoDep"
+              },
+              {
+                "type": "tag-tech/Ndef"
+              },
+              {
+                "type": "tag-tech/MifareClassic"
+              },
+              {
+                "type": "tag-tech/MifareUL"
+              }
+            ]
+          }
+        ],
+        "metadata": [
+          {
+            "name": "other-aid",
+            "value": "F0010203040506"
+          }
+        ]
+      }
+    ],
+    "extensionAbilities": [
+      {
+        "name": "EntryBackupAbility",
+        "srcEntry": "./ets/entrybackupability/EntryBackupAbility.ets",
+        "type": "backup",
+        "exported": false,
+        "metadata": [
+          {
+            "name": "ohos.extension.backup",
+            "resource": "$profile:backup_config"
+          }
+        ]
+      }
+    ],
+    "requestPermissions": [
+      {
+        "name": "ohos.permission.ACCESS_BLUETOOTH",
+        "reason": "$string:bluetooth_permission_reason",
+        "usedScene": {
+          "abilities": [
+            "EntryAbility"
+          ],
+          "when": "inuse"
+        }
+      },
+      {
+        "name": "ohos.permission.NFC_TAG",
+        "reason": "$string:nfc_tag_permission_reason"
+      },
+      {
+        "name": "ohos.permission.NFC_CARD_EMULATION",
+        "reason": "$string:nfc_hce_permission_reason"
+      }
+    ]
+  }
+}

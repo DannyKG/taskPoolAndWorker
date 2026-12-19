@@ -1,0 +1,23 @@
+{
+  "module": {
+    "name": "LoginLibrary",
+    "type": "shared",
+    "description": "$string:shared_desc",
+    "deviceTypes": [
+      "phone"
+    ],
+    "deliveryWithInstall": true,
+    "pages": "$profile:main_pages",
+    "abilities": [
+      {
+        "name": "LoginLibraryAbility",
+        "srcEntry": "./ets/loginlibraryability/LoginLibraryAbility.ets",
+        "description": "$string:LoginLibraryAbility_desc",
+        "icon": "$media:layered_image",
+        "label": "$string:LoginLibraryAbility_label",
+        "startWindowIcon": "$media:startIcon",
+        "startWindowBackground": "$color:start_window_background"
+      }
+    ]
+  }
+}

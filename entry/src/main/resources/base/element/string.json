@@ -1,0 +1,28 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "label"
+    },
+    {
+      "name": "bluetooth_permission_reason",
+      "value": "用于扫描、连接附近蓝牙设备并收发数据。"
+    },
+    {
+      "name": "nfc_tag_permission_reason",
+      "value": "用于读取和写入附近的 NFC 标签。"
+    },
+    {
+      "name": "nfc_hce_permission_reason",
+      "value": "用于主机卡模拟，与 NFC 读卡器收发 APDU。"
+    }
+  ]
+}
